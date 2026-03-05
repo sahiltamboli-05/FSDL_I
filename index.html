@@ -1,32 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - Assignment 3</title>
+    <title>Sahil Tamboli | Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-    <div class="container">
-        <h1>Contact Us</h1>
-        <p>Modern UI - Advanced JS</p>
-        <form id="contactForm">
-            <div class="form-group">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">Sahil.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="name">Sahil Tamboli.</h1>
+                <h2 class="role">I build things for the web.</h2>
+                <p class="summary">I'm a passionate developer specializing in building exceptional digital experiences.
+                    Currently, I'm focused on building accessible, human-centered products.</p>
+                <a href="#projects" class="cta-button">Check out my work!</a>
             </div>
-            <div class="form-group">
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
+            <div class="hero-graphic">
+                <div class="blob"></div>
             </div>
-            <div class="form-group">
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" required></textarea>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hello! My name is Sahil and I enjoy creating things that live on the internet. My interest in web
+                        development started back in the day when I decided to try editing custom Tumblr themes — turns
+                        out hacking together HTML & CSS taught me a lot about coding!</p>
+                    <p>Fast-forward to today, and I've had the privilege of working at an advertising agency, a
+                        start-up, a huge corporation, and a student-led design studio. My main focus these days is
+                        building accessible, inclusive products and digital experiences for a variety of clients.</p>
+                    <p>Here are a few technologies I've been working with recently:</p>
+                    <ul class="skills-list">
+                        <li>JavaScript (ES6+)</li>
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>TypeScript</li>
+                        <li>Next.js</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://via.placeholder.com/300" alt="Sahil Tamboli">
+                    </div>
+                </div>
             </div>
-            <button type="submit">Submit</button>
-        </form>
-        <div id="responseMessage"></div>
-    </div>
-    <script src="form.js"></script>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2 class="section-title">Some Things I've Built</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">Feature-Rich Application</h3>
+                        <p class="project-desc">A complex web app allowing users to manage their daily tasks,
+                            collaborate with teams in real-time, and visualize their progress with advanced charts and
+                            analytics.</p>
+                        <ul class="project-tech">
+                            <li>React</li>
+                            <li>Node.js</li>
+                            <li>MongoDB</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-desc">A beautiful, responsive e-commerce storefront with a custom shopping
+                            cart, Stripe integration for payments, and an administrative dashboard.</p>
+                        <ul class="project-tech">
+                            <li>Next.js</li>
+                            <li>TypeScript</li>
+                            <li>Tailwind</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 class="project-title">AI Content Generator</h3>
+                        <p class="project-desc">An AI-powered application that helps creators generate content ideas,
+                            draft blog posts, and summarize long articles using sophisticated language models.</p>
+                        <ul class="project-tech">
+                            <li>Python</li>
+                            <li>OpenAI API</li>
+                            <li>Vue.js</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-text">Although I'm not currently looking for any new opportunities, my inbox is always
+                open. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+
+            <form id="portfolioContactForm" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="contactName" placeholder="Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="contactEmail" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="contactMessage" placeholder="Message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <span class="btn-text">Say Hello</span>
+                </button>
+                <div id="formStatus" class="form-status"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with ❤️ by Sahil Tamboli. The layout is just dummy data for representation.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
